@@ -1,4 +1,8 @@
-## Hi there 👋
+<img width="447" height="447" alt="download" src="https://github.com/user-attachments/assets/67bc0bf8-28d0-43d9-b0f5-daa3d018bdef" />
+<img width="447" height="447" alt="images" src="https://github.com/user-attachments/assets/4a93e203-b685-4f5d-8c23-72ad2900aba5" />
+<img width="447" height="447" alt="images" src="https://github.com/user-attachments/assets/f0cf9eb3-1c54-4aec-b26b-68c665890697" />
+
+
 
 <!--
 **JessicaSilva-Oliveira/JessicaSilva-Oliveira** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
