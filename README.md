@@ -1,7 +1,7 @@
 👋 Olá! Bem-vindo ao meu perfil.
 
 * 🎓 Cursando **Análise e Desenvolvimento de Sistemas**
-* 🎓 Cursando ** Técnico Informática para Internet
+* 🎓 Cursando **Técnico Informática para Internet**
 * 📍 **Rio de Janeiro, RJ**
 * 💻 Praticando **HTML, CSS, JavaScript** e criação de interfaces web
 
