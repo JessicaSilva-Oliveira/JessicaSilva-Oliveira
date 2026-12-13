@@ -1,3 +1,11 @@
+👋 Olá! Bem-vindo ao meu perfil.
+
+* 🎓 Cursando **Análise e Desenvolvimento de Sistemas**
+* 📍 **Rio de Janeiro, RJ**
+* 💻 Praticando **HTML, CSS, JavaScript** e criação de interfaces web
+
+
+
 <img width="150" height="150" alt="images" src="https://github.com/user-attachments/assets/96edf04a-0d10-455a-8236-49466a86f5d0" />
 
 
