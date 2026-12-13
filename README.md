@@ -6,14 +6,14 @@
 
 
 
-<img width="150" height="150" alt="images" src="https://github.com/user-attachments/assets/96edf04a-0d10-455a-8236-49466a86f5d0" />
+<img width="60" height="60" alt="images" src="https://github.com/user-attachments/assets/96edf04a-0d10-455a-8236-49466a86f5d0" />
 
 
 
-<img width="150" height="150" alt="images" src="https://github.com/user-attachments/assets/21693e94-cbfc-484d-b75c-4d92fda67bc5" />
+<img width="60" height="60" alt="images" src="https://github.com/user-attachments/assets/21693e94-cbfc-484d-b75c-4d92fda67bc5" />
 
 
-<img width="150" height="150" alt="images" src="https://github.com/user-attachments/assets/d6e457cc-eea9-4151-8e5d-dfff5d8a0fd6" />
+<img width="60" height="60" alt="images" src="https://github.com/user-attachments/assets/d6e457cc-eea9-4151-8e5d-dfff5d8a0fd6" />
 
 
 
